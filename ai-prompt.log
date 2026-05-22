@@ -1,0 +1,14 @@
+# AI Prompt Log
+# Append a numbered entry for every AI interaction in the order they occurred.
+# See TASKS.md for the required format.
+---
+timestamp: 2026-05-21T08:00:00Z
+model: GPT-5 Codex
+prompt: |
+  as a senior software engineer try to understand the project and the requirement we need to build this
+  so whats your plan on how we gonna do this lets discuss for folder structure, application architecture and bug free app before code
+  are we handling that race condition as well if two user try to order single product and api pagination?
+  ok i thihnk we should think of more problem that we can get and plan everything before code
+  ok lets code and test as well after you complete if you find any bugs during testing, fix that and test it again.
+  Correct the sorting order of the order history from latest to old
+  Add readme file on how to start the project
