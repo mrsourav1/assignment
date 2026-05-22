@@ -7,6 +7,14 @@ This project contains:
 ## Prerequisites
 - Docker Desktop (or Docker Engine + Docker Compose)
 
+## Run From GitHub
+```bash
+git clone https://github.com/mrsourav1/assignment.git
+cd assignment
+git checkout candidate/mrsourav1
+docker compose up --build
+```
+
 ## Start the Project
 From the repository root:
 
